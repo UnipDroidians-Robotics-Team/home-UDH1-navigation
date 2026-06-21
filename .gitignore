@@ -1,0 +1,39 @@
+# ROS 2 and colcon
+build/
+install/
+log/
+
+# Python generated files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+
+# Test and coverage files
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ROS 2 bags and recordings
+rosbag2_*/
+*.db3
+*.mcap
+
+# Temporary and backup files
+*.tmp
+*.temp
+*.bak
+*.log
+*~
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini

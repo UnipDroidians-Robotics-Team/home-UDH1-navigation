@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>udh1_navigation</name>
+  <version>0.0.0</version>
+
+  <description>
+  ROS 2 package responsible for navigation, odometry, safety, localization, laser filtering, and map management for the UDH1 robotic platform.
+  </description>
+
+  <maintainer email="unipdroidians@gmail.com">
+  UnipDroidians Robotics Team
+  </maintainer>
+  
+  <license>MIT</license>
+
+  <depend>rclpy</depend>
+
+  <test_depend>ament_copyright</test_depend>
+  <test_depend>ament_flake8</test_depend>
+  <test_depend>ament_pep257</test_depend>
+  <test_depend>python3-pytest</test_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

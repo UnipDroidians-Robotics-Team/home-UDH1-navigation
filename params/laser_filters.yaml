@@ -1,0 +1,17 @@
+scan_filter_chain:
+  ros__parameters:
+    scan_filter_chain:
+      - name: angle_filter
+        type: laser_filters/LaserScanAngularBoundsFilterInPlace
+        params:
+          lower_angle: -2.35619
+          upper_angle: 2.35619
+
+laser_filter:
+  ros__parameters:
+    scan_filter_chain:
+      - name: angle_filter
+        type: laser_filters/LaserScanAngularBoundsFilterInPlace
+        params:
+          lower_angle: -2.35619
+          upper_angle: 2.35619
